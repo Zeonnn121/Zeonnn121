@@ -86,5 +86,5 @@
 <h3 align="left">📊 GitHub Stats</h3>
 
 <div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Zeonnn121&layout=compact&langs_count=6&theme=gruvbox&hide_border=false" height="150" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Zeonnn121&layout=compact&langs_count=6&theme=gruvbox&hide_border=false&v=2" height="150" alt="Top Languages" />
 </div>
